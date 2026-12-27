@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ElectricianGame.ConsoleApp/ElectricianGame.ConsoleApp.csproj" />
+  <Project Path="ElectricianGame.Core/ElectricianGame.Core.csproj" />
+  <Project Path="ElectricianGame.Tests/ElectricianGame.Tests.csproj" />
+</Solution>
